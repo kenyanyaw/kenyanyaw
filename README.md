@@ -33,15 +33,6 @@ I am Wilson Kenyanya, a junior full-stack engineer and fourth-year student at De
 
 [View resume](https://YOUR_RESUME_LINK) · [Contact me](mailto:YOUR_EMAIL)
 
-## Featured projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| [**Bulk Email Platform**](https://PROJECT_LINK_1) | Sending email to many recipients | Angular, TypeScript, Tailwind CSS, Go, PostgreSQL |
-| [**E-commerce Store**](https://PROJECT_LINK_2) | Online shopping application | Angular, TypeScript, Tailwind CSS, Go, PostgreSQL |
-| [**Portfolio System**](https://PROJECT_LINK_3) | Showcasing projects and skills | Angular, TypeScript, Tailwind CSS, Go, PostgreSQL, GitHub Actions |
-| [**Admin Dashboard**](https://PROJECT_LINK_4) | Managing application data | Angular, TypeScript, Tailwind CSS, Python, PostgreSQL |
-| [**Tips Portal**](https://PROJECT_LINK_5) | Web portal for tips | Angular, TypeScript, Tailwind CSS, Go, PostgreSQL |
 
 ## Skills
 
