@@ -1,17 +1,29 @@
-<h1 align="center">Hey, this is Wilson Kenyanya</h1>
-
-<h3 align="center">Junior Full-Stack Developer</h3>
-
-<p align="center"><b>Actively open to job opportunities in IT, Software Development, and ICT.</b></p>
-
 <p align="center">
-  <a href="https://YOUR_WEBSITE"><img src="https://img.shields.io/badge/Website-161b22?style=for-the-badge" alt="Website" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://github.com/kenyanyaw"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=32&duration=1000&repeat=false&color=E6EDF3&center=true&vCenter=true&width=850&height=60&lines=HEY%2C+THIS+IS+WILSON+KENYANYA" alt="Hey, this is Wilson Kenyanya" />
 </p>
 
-<p align="center">📧 YOUR_EMAIL · 📞 YOUR_PHONE · 📍 Kenya</p>
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=1000&repeat=false&color=E6EDF3&center=true&vCenter=true&width=850&height=35&lines=Junior+Full-Stack+Developer+%C2%B7+Open+to+Work" alt="Junior Full-Stack Developer, open to work" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=13&duration=1000&repeat=false&color=E6EDF3&center=true&vCenter=true&width=900&height=30&lines=Actively+open+to+job+opportunities+in+IT%2C+Software+Development%2C+and+ICT." alt="Actively open to job opportunities in IT, Software Development, and ICT." />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-161b22" alt="LinkedIn" /></a>
+  <a href="https://github.com/kenyanyaw"><img src="https://img.shields.io/badge/GitHub-161b22?logo=github" alt="GitHub" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-161b22?logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:YOUR_PHONE"><img src="https://img.shields.io/badge/Call_me-161b22" alt="Phone" /></a>
+</p>
+
+<p align="center">
+  <a href="https://YOUR_WEBSITE"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO_%E2%86%97-0a0a0a?style=for-the-badge" alt="Visit my portfolio" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=12&duration=1000&repeat=false&color=E6EDF3&center=true&vCenter=true&width=850&height=30&lines=Angular+%C2%B7+TypeScript+%C2%B7+Go+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+PostgreSQL+%C2%B7+Docker" alt="Angular, TypeScript, Go, Node.js, Python, PostgreSQL, Docker" />
+</p>
 
 ---
 
