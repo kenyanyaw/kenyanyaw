@@ -19,7 +19,7 @@
 
 ## About me
 
-I am a YOUR_ROLE working on YOUR_FIELD. I enjoy WHAT_YOU_ENJOY.
+Junior Fullstack Developer
 
 ## Current focus
 
