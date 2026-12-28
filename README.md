@@ -2,7 +2,7 @@
 <!-- Replace YOUR_USERNAME, YOUR_NAME and all other CAPITAL placeholders -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=161b22&height=180&text=YOUR_NAME&fontColor=e6edf3&fontSize=48" width="100%" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=161b22&height=180&text=WILSON_KENYANYA&fontColor=e6edf3&fontSize=48" width="100%" alt="banner" />
 </p>
 
 <p align="center">
