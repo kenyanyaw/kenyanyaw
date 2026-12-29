@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kenyanya.dev"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO_%E2%86%97-0a0a0a?style=for-the-badge" alt="Visit my portfolio" /></a>
+  <a href="https://kenyanyaw.dev"><img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO_%E2%86%97-0a0a0a?style=for-the-badge" alt="Visit my portfolio" /></a>
 </p>
 
 ---
