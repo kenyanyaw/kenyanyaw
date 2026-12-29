@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-161b22" alt="LinkedIn" /></a>
   <a href="mailto:kirochiwilson@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="tel:+254799213414"><img src="https://img.shields.io/badge/Call_me-161b22" alt="Phone" /></a>
 </p>
