@@ -12,8 +12,8 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-161b22" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-161b22?logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="tel:YOUR_PHONE"><img src="https://img.shields.io/badge/Call_me-161b22" alt="Phone" /></a>
+  <a href="mailto:kirochiwilson@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:+254799213414"><img src="https://img.shields.io/badge/Call_me-161b22" alt="Phone" /></a>
 </p>
 
 <p align="center">
@@ -34,6 +34,6 @@ I am Wilson Kenyanya, a junior full-stack engineer and fourth-year student at De
 |---|---|
 | **Frontend** | Responsive interfaces with Angular, TypeScript and Tailwind CSS |
 | **Backend** | REST APIs with Go, Node.js or Python |
-| **Databases** | Data storage with PostgreSQL and Redis |
+| **Databases** | Data storage with PostgreSQL, MongoDB and Redis |
 | **DevOps** | Docker, Linux and GitHub Actions workflows |
 | **IT and ICT** | Software development and technical support tasks |
