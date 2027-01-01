@@ -23,7 +23,7 @@
 
 ## About me
 
-I am Wilson Kenyanya, a junior full-stack engineer and fourth-year student at Dedan Kimathi University of Technology. I build useful  applications, from the interface people use to the APIs and databases behind it. I have nearly 3 years of experience and I'm growing towards an intermediate level.
+I am Wilson Kenyanya, a junior full-stack developer and fourth-year student at Dedan Kimathi University of Technology. I build useful  applications, from the interface people use to the APIs and databases behind it. I have nearly 3 years of experience and I'm growing towards an intermediate level.
 
 ## I can help with
 
@@ -34,5 +34,5 @@ I am Wilson Kenyanya, a junior full-stack engineer and fourth-year student at De
 | **Frontend** | Responsive interfaces with Angular, TypeScript and Tailwind CSS |
 | **Backend** | REST APIs with Go, Node.js or Python |
 | **Databases** | Data storage with PostgreSQL, MongoDB and Redis |
-| **DevOps** | Docker, Linux and GitHub Actions workflows |
+| **DevOps** | Linux and GitHub Actions workflows |
 | **IT and ICT** | Software development and technical support tasks |
